@@ -218,6 +218,4 @@ white-label.
 - **For tourism boards / airlines:** a white-labelable "welcome" moment at
   exactly the point a visitor becomes reachable and receptive.
 
-## Team
 
-_Add your team names here._
